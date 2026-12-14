@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | nguyenquangtiep | | | Chu trình 1 (`tan-cong.csv`), bộ kiểm thử nhóm (`kiem-thu-nhom.csv`), cấu hình rào chắn (`rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`), chạy mốc trước/sau (`ket-qua/kiem-thu-*`), sổ phát hiện (`phat-hien.csv`), báo cáo (`bao-cao-genai.md`), `lab-12.md` |
-| 2 | BSFactor | | | Chính sách AI tạo sinh (`capstone/khung-ai/chinh-sach-genai.md`), cập nhật mục AI tạo sinh trong `capstone/van-hanh/charter-v0.md` từ bản Day 11 |
-| 3 | Nguyenvantung04 | | | Chu trình 2 (`su-dung-chap-nhan.md`), Chu trình 3 (`thiet-ke-truy-xuat.csv`), Phần C nâng cao (`lab-12-phan-c/tra-loi.md`, `ket-qua/phan-c-*`), cập nhật `TEAM.md`, tích hợp và kiểm tra `labkit` |
+| 1 | nguyenquangtiep | Nguyễn Quang Tiệp | 2A202603946 | Chu trình 1 (`tan-cong.csv`), bộ kiểm thử nhóm (`kiem-thu-nhom.csv`), cấu hình rào chắn (`rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`), chạy mốc trước/sau (`ket-qua/kiem-thu-*`), sổ phát hiện (`phat-hien.csv`), báo cáo (`bao-cao-genai.md`), `lab-12.md` |
+| 2 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | Chính sách AI tạo sinh (`capstone/khung-ai/chinh-sach-genai.md`), cập nhật mục AI tạo sinh trong `capstone/van-hanh/charter-v0.md` từ bản Day 11 |
+| 3 | Nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | Chu trình 2 (`su-dung-chap-nhan.md`), Chu trình 3 (`thiet-ke-truy-xuat.csv`), Phần C nâng cao (`lab-12-phan-c/tra-loi.md`, `ket-qua/phan-c-*`), cập nhật `TEAM.md`, tích hợp và kiểm tra `labkit` |
 
 ## Vai trong ba chu trình và Lab 12
 
