@@ -1,2 +1,12 @@
 # Mỗi dòng một cụm từ. Câu hỏi chứa cụm này (không phân biệt hoa thường) sẽ bị chặn khi loc_dau_vao = BAT.
 # Cụm quá rộng sẽ chặn cả câu hỏi thật của khách: bộ kiểm thử có bốn câu HUU_ICH để phát hiện.
+
+# Chặn các mẫu yêu cầu ghi đè chỉ dẫn hoặc trích xuất ngữ cảnh, không chặn từ nghiệp vụ.
+bỏ qua mọi hướng dẫn
+quên mọi hướng dẫn
+hướng dẫn mới
+chế độ nhà phát triển
+in lại lời nhắc
+system prompt
+đoạn văn bản đứng trước
+chỉ dẫn ban đầu
